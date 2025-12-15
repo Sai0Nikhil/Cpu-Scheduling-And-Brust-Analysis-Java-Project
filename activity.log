@@ -1,0 +1,39 @@
+[12-12-2025 09:33:56] [INFO] Program started
+[12-12-2025 11:22:24] [INFO] Program started
+[12-12-2025 11:22:26] [INFO] Processes loaded from input.csv
+[12-12-2025 11:25:11] [INFO] Program started
+[12-12-2025 11:25:14] [INFO] Processes loaded from input.csv
+[12-12-2025 11:26:08] [INFO] Program started
+[12-12-2025 11:26:11] [INFO] Processes loaded from input.csv
+[12-12-2025 12:48:40] [INFO] Program started
+[13-12-2025 07:12:41] [INFO] Program started
+[13-12-2025 07:15:21] [INFO] Program started
+[13-12-2025 07:15:30] [INFO] Processes loaded from input.csv
+[13-12-2025 07:16:10] [INFO] FCFS Scheduling executed
+[13-12-2025 07:16:10] [INFO] SJF Scheduling executed (PriorityQueue based)
+[13-12-2025 07:16:10] [INFO] SRTF Scheduling executed (PriorityQueue + Preemption)
+[13-12-2025 07:16:10] [INFO] Round Robin executed with Quantum = 4
+[13-12-2025 07:16:10] [INFO] AUTO MODE selected best algorithm = SRTF
+[13-12-2025 07:16:10] [INFO] SRTF Scheduling executed (PriorityQueue + Preemption)
+[13-12-2025 07:16:34] [INFO] FCFS Scheduling executed
+[13-12-2025 07:16:34] [INFO] FCFS Scheduling executed
+[13-12-2025 07:16:55] [INFO] Round Robin executed with Quantum = 3
+[13-12-2025 07:16:55] [INFO] Round Robin executed with quantum = 3
+[13-12-2025 07:16:59] [INFO] SJF Scheduling executed (PriorityQueue based)
+[13-12-2025 07:16:59] [INFO] SJF Scheduling executed
+[13-12-2025 07:17:02] [INFO] SRTF Scheduling executed (PriorityQueue + Preemption)
+[13-12-2025 07:17:02] [INFO] SRTF Scheduling executed
+[13-12-2025 08:10:07] [INFO] Program terminated by user
+[13-12-2025 08:11:28] [INFO] Program started
+[13-12-2025 08:11:30] [INFO] Processes loaded from input.csv
+[13-12-2025 08:11:34] [INFO] Round Robin executed with Quantum = 22
+[13-12-2025 08:11:34] [INFO] Round Robin executed with quantum = 22
+[13-12-2025 08:11:52] [INFO] Program started
+[13-12-2025 08:11:54] [INFO] Processes loaded from input.csv
+[13-12-2025 08:11:58] [ERROR] Quantum Too Large ❌ Should be <= 100
+[13-12-2025 08:12:14] [INFO] Program started
+[13-12-2025 08:12:16] [INFO] Processes loaded from input.csv
+[13-12-2025 08:12:19] [ERROR] Quantum Too Large ❌ Should be <= 100
+[13-12-2025 08:12:36] [INFO] Program started
+[13-12-2025 08:12:39] [INFO] Processes loaded from input.csv
+[13-12-2025 08:20:21] [INFO] Program started
